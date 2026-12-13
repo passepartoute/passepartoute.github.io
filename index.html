@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>mysibo · 站点导航</title>
+  <link rel="canonical" href="https://myasibo.cc/" />
+  <style>
+    :root { color-scheme: light dark; }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; min-height: 100vh; display: flex; align-items: center; justify-content: center;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans SC", sans-serif;
+      background: Canvas; color: CanvasText; padding: 32px 20px;
+    }
+    main { width: 100%; max-width: 640px; }
+    h1 { font-size: 1.9em; margin: 0 0 6px; letter-spacing: .02em; }
+    .sub { margin: 0 0 28px; opacity: .62; font-size: .95em; }
+    ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; }
+    a {
+      display: flex; justify-content: space-between; align-items: baseline; gap: 16px;
+      padding: 16px 18px; border: 1px solid color-mix(in srgb, CanvasText 18%, transparent);
+      border-radius: 10px; text-decoration: none; color: inherit;
+      transition: border-color .15s, transform .15s;
+    }
+    a:hover { border-color: color-mix(in srgb, CanvasText 45%, transparent); transform: translateY(-1px); }
+    strong { font-weight: 600; }
+    span { opacity: .6; font-size: .88em; text-align: right; }
+    footer { margin-top: 28px; font-size: .82em; opacity: .45; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>mysibo</h1>
+    <p class="sub">三个独立站点，一个入口。</p>
+    <ul>
+      <li><a href="https://astocks.myasibo.cc/"><strong>A-Stock 每日选股</strong><span>每日报告 · 校准 · 论文</span></a></li>
+      <li><a href="https://physics.myasibo.cc/"><strong>物理互动精讲</strong><span>沪科版初中 · 22 个必做实验</span></a></li>
+      <li><a href="https://geometry.myasibo.cc/"><strong>几何互动精讲</strong><span>沪教版初中 · 20 节点全景图</span></a></li>
+    </ul>
+    <footer>Hosted on GitHub Pages</footer>
+  </main>
+</body>
+</html>
